@@ -60,6 +60,7 @@
 
 ---
 
+
 ## 🛠️ Technical Skills
 
 <table align="center" width="100%">
@@ -70,31 +71,47 @@
 <h3>🔌 Embedded Systems & Firmware</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,arduino,raspberrypi"/>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FreeRTOS-65B32E?style=flat-square"/>
 </p>
 
 <p>
   ESP32, ESP32-CAM, Arduino Uno, Raspberry Pi,
-  Embedded C/C++, GPIO, PWM, ADC,
-  sensor and actuator interfacing
+  embedded C/C++, GPIO, PWM, ADC,
+  timers, interrupts, sensor interfacing,
+  ESP-IDF and FreeRTOS fundamentals
 </p>
 
 </td>
 
 <td width="50%" align="center" valign="top">
 
-<h3>📡 IoT & Communication</h3>
+<h3>📡 IoT & Communication Protocols</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/UART-00599C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/I2C-009688?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SPI-7B1FA2?style=flat-square"/>
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/Wi--Fi-0078D4?style=flat-square&logo=wifi&logoColor=white"/>
   <img src="https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IoT-009688?style=flat-square"/>
+  <img src="https://img.shields.io/badge/BLE_HID-1565C0?style=flat-square"/>
 </p>
 
 <p>
-  UART, I2C, SPI fundamentals,
-  Bluetooth Low Energy, BLE HID, Wi-Fi,
-  TCP/IP, UDP, HTTP, REST APIs and WebSockets
+  <img src="https://img.shields.io/badge/TCP%2FIP-37474F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/UDP-E65100?style=flat-square"/>
+  <img src="https://img.shields.io/badge/HTTP-455A64?style=flat-square"/>
+  <img src="https://img.shields.io/badge/WebSocket-263238?style=flat-square"/>
+</p>
+
+<p>
+  Serial communication, wireless connectivity,
+  network protocols, device-to-device communication,
+  IoT telemetry and SPI fundamentals
 </p>
 
 </td>
@@ -113,7 +130,7 @@
 
 <p>
   Circuit design and simulation, PCB design fundamentals,
-  power management, voltage regulation, motor drivers,
+  power management, voltage regulation, component selection,
   hardware prototyping and circuit debugging
 </p>
 
@@ -121,18 +138,19 @@
 
 <td width="50%" align="center" valign="top">
 
-<h3>🤖 Robotics & Intelligent Systems</h3>
+<h3>🤖 Robotics & Control Systems</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Robotics-455A64?style=flat-square"/>
-  <img src="https://img.shields.io/badge/MPU6050-00897B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/IMU-00897B?style=flat-square"/>
   <img src="https://img.shields.io/badge/Motor_Control-FF6F00?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Sensors-546E7A?style=flat-square"/>
 </p>
 
 <p>
-  Motor control, inertial sensing, ultrasonic and IR sensors,
-  autonomous navigation, obstacle detection,
-  sensor calibration and hardware–software integration
+  Motor drivers, actuator control, inertial sensing,
+  sensor calibration, autonomous navigation,
+  obstacle detection and hardware–software integration
 </p>
 
 </td>
@@ -144,12 +162,16 @@
 <h3>💻 Programming & Development</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,git,github"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux"/>
 </p>
 
 <p>
   C, C++, Python, Java, SQL,
-  object-oriented programming, debugging,
+  object-oriented programming, software debugging,
   version control and technical documentation
 </p>
 
@@ -164,43 +186,15 @@
 </p>
 
 <p>
-  YOLO, MobileNetV2, CNNs, object detection,
-  image processing, Explainable AI (Grad-CAM),
+  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=ultralytics&logoColor=black"/>
+  <img src="https://img.shields.io/badge/XAI-673AB7?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Edge_AI-37474F?style=flat-square"/>
+</p>
+
+<p>
+  Image processing, object detection, CNNs,
+  YOLO, MobileNetV2, Explainable AI,
   machine learning and Edge AI fundamentals
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center" valign="top">
-
-<h3>⚙️ Engineering Tools & Platforms</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,arduino,linux"/>
-</p>
-
-<p>
-  Arduino IDE, ESP-IDF, Raspberry Pi OS,
-  LTspice, Fusion 360, Wireshark,
-  NVIDIA Sionna RT and FreeRTOS fundamentals
-</p>
-
-</td>
-
-<td width="50%" align="center" valign="top">
-
-<h3>🌐 Backend & System Integration</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,postgresql,sqlite"/>
-</p>
-
-<p>
-  FastAPI, Flask, React, PostgreSQL, SQLite,
-  device-to-server communication,
-  telemetry dashboards and data acquisition
 </p>
 
 </td>
@@ -218,15 +212,6 @@
 | [AstraVision](https://github.com/Jalmesh53/AstraVision) | Autonomous security patrolling robot with obstacle detection, line-following navigation, live surveillance and intelligent security alerts. | Arduino Uno, ESP32-CAM, Sensors, MobileNetV2 |
 | [ESP32 Wireless Air Mouse](https://github.com/Jalmesh53/ESP32-Based-Wireless-Air-Mouse) | Portable motion-controlled wireless mouse using inertial sensing and Bluetooth Low Energy HID. | ESP32-CAM, MPU6050, I2C, BLE HID |
 | [RF Digital Twin for Intelligent IoT Connectivity](https://github.com/Jalmesh53/RF-Digital-Twin-IoT) | RF propagation simulation and IoT telemetry platform for wireless connectivity analysis. Physical validation pending. | NVIDIA Sionna RT, ESP-IDF, FreeRTOS, FastAPI, React |
-
----
-
-## 🏆 Achievements
-
-- Top 15 Finalist – Maruti Suzuki Innovation Ideathon (I-Hack), E-Summit, IIT Bombay.
-- Smart India Hackathon – Internal Round Qualified.
-- NVIDIA 6G Developer Program Member.
-- CGPA: 9.75/10 (Till 5th Semester).
 
 ---
 
