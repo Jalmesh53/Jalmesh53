@@ -211,7 +211,7 @@
 | [PCBVision](https://github.com/Jalmesh53/PCBVision) | Raspberry Pi-based automated PCB inspection system integrating component detection, reference-based verification, explainable AI and hardware feedback. | Raspberry Pi, Python, GPIO, YOLO, OpenCV |
 | [AstraVision](https://github.com/Jalmesh53/AstraVision) | Autonomous security patrolling robot with obstacle detection, line-following navigation, live surveillance and intelligent security alerts. | Arduino Uno, ESP32-CAM, Sensors, MobileNetV2 |
 | [ESP32 Wireless Air Mouse](https://github.com/Jalmesh53/ESP32-Based-Wireless-Air-Mouse) | Portable motion-controlled wireless mouse using inertial sensing and Bluetooth Low Energy HID. | ESP32-CAM, MPU6050, I2C, BLE HID |
-| [RF Digital Twin for Intelligent IoT Connectivity](https://github.com/Jalmesh53/RF-Digital-Twin-IoT) | RF propagation simulation and IoT telemetry platform for wireless connectivity analysis. Physical validation pending. | NVIDIA Sionna RT, ESP-IDF, FreeRTOS, FastAPI, React |
+| [RF Digital Twin for Intelligent IoT Connectivity](https://github.com/Jalmesh53/RF-Digital-Twin-IoT) | RF propagation simulation and IoT telemetry platform for wireless connectivity analysis. | NVIDIA Sionna RT, ESP-IDF, FreeRTOS, FastAPI, React |
 
 ---
 
